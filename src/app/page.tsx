@@ -34,8 +34,8 @@ export default async function HomePage() {
               Curated Collection
             </p>
             <h1 className="font-display text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-              Premium products,{' '}
-              <span className="gradient-text">thoughtfully curated</span>
+              The store that{' '}
+              <em className="italic text-kiosk-primary">sells itself</em>
             </h1>
             <p className="mt-6 text-lg text-kiosk-text-muted leading-relaxed max-w-lg">
               Discover a handpicked selection of electronics, lifestyle gear, and everyday essentials — designed for people who care about quality.
@@ -69,8 +69,8 @@ export default async function HomePage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
               <div className="absolute bottom-0 left-0 p-4">
-                <h3 className="font-display font-semibold text-sm">{cat.name}</h3>
-                <p className="text-xs text-kiosk-text-muted">{cat._count.products} products</p>
+                <h3 className="font-display font-semibold text-sm text-white">{cat.name}</h3>
+                <p className="text-xs text-white/70">{cat._count.products} products</p>
               </div>
             </Link>
           ))}
